@@ -55,14 +55,14 @@ export interface Content {
   orgs: { title: string; intro: string; list: Org[] }
   skills: { title: string; list: { name: string; items: string }[] }
   proof: { title: string; awards: string; awardList: { name: string; detail: string }[]; papers: string; paperList: { name: string; detail: string }[]; certs: string; certList: { issuer: string; items: string[] }[] }
-  end: { title: string; text: string; photoAlt: string; top: string }
+  end: { title: string; text: string; places: { label: string; value: string }[]; photoAlt: string; top: string }
 }
 
 const id: Content = {
   nav: { work: 'Proyek', experience: 'Pengalaman', skills: 'Keahlian', contact: 'Kontak', menu: 'Buka menu', close: 'Tutup menu' },
   cv: { label: 'Unduh CV', file: 'cv/CV-Armiza-Rahmaddion-ID.pdf' },
   hero: {
-    intro: 'Founder bikindigi, pengembang web dan Android di Batam. Saya mengubah kerja manual menjadi sistem digital',
+    intro: 'Founder bikindigi, pengembang web dan Android. Saya mengubah kerja manual menjadi sistem digital',
     see: 'Lihat proyek',
     photoAlt: 'Armiza Rahmaddion memakai toga wisuda',
   },
@@ -151,13 +151,13 @@ const id: Content = {
       { issuer: 'Komdigi & MySkill', items: ['Konsep Pemrograman, 2025', 'Figma UI/UX, Frontend, Analisis Data, 2023'] },
     ],
   },
-  end: { title: 'Mari bekerja sama', text: 'Terbuka untuk proyek lewat bikindigi, juga kerja remote atau di Batam, Pekanbaru, Jakarta, dan Bekasi', photoAlt: 'Armiza Rahmaddion mengenakan jas hitam', top: 'Kembali ke atas' },
+  end: { title: 'Mari bekerja sama', text: 'Terbuka untuk proyek lewat bikindigi dan peluang kerja', places: [{ label: 'Domisili', value: 'Batam, Kepulauan Riau' }, { label: 'Lokasi kerja', value: 'Remote, Batam, Pekanbaru, Jakarta, Bekasi' }], photoAlt: 'Armiza Rahmaddion mengenakan jas hitam', top: 'Kembali ke atas' },
 }
 
 const en: Content = {
   nav: { work: 'Work', experience: 'Experience', skills: 'Skills', contact: 'Contact', menu: 'Open menu', close: 'Close menu' },
   cv: { label: 'Download CV', file: 'cv/CV-Armiza-Rahmaddion-EN.pdf' },
-  hero: { intro: 'Founder of bikindigi, web and Android developer in Batam, Indonesia. I turn manual work into digital systems', see: 'See projects', photoAlt: 'Armiza Rahmaddion in graduation dress' },
+  hero: { intro: 'Founder of bikindigi, web and Android developer. I turn manual work into digital systems', see: 'See projects', photoAlt: 'Armiza Rahmaddion in graduation dress' },
   story: ['Receipts, stock and reports are still done by hand', 'I start from the problem, not the technology', 'That is why I founded bikindigi'],
   storyNote: 'Websites and digital systems for businesses, schools, institutions and organizations',
   about: {
@@ -240,7 +240,7 @@ const en: Content = {
       { issuer: 'Komdigi & MySkill', items: ['Programming Concepts, 2025', 'Figma UI/UX, Frontend, Data Analysis, 2023'] },
     ],
   },
-  end: { title: "Let's work together", text: 'Open to projects through bikindigi, and to roles that are remote or in Batam, Pekanbaru, Jakarta and Bekasi', photoAlt: 'Armiza Rahmaddion in a black suit', top: 'Back to top' },
+  end: { title: "Let's work together", text: 'Open to projects through bikindigi and to job opportunities', places: [{ label: 'Based in', value: 'Batam, Riau Islands, Indonesia' }, { label: 'Work locations', value: 'Remote, Batam, Pekanbaru, Jakarta, Bekasi' }], photoAlt: 'Armiza Rahmaddion in a black suit', top: 'Back to top' },
 }
 
 export const content: Record<Lang, Content> = { id, en }

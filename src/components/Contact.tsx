@@ -29,6 +29,14 @@ export function Contact({ t }: { t: Content }) {
           <a href={`mailto:${contact.email}`} className="mt-10 w-fit break-all text-[clamp(19px,2.2vw,32px)] font-medium underline decoration-2 underline-offset-8 transition-colors duration-150 hover:text-lime">
             {contact.email}
           </a>
+          <dl className="mt-10 flex flex-wrap gap-x-12 gap-y-5">
+            {t.end.places.map((p) => (
+              <div key={p.label}>
+                <dt className="text-[15px]">{p.label}</dt>
+                <dd className="mt-1 text-lg font-medium">{p.value}</dd>
+              </div>
+            ))}
+          </dl>
           <div className="mt-10 flex flex-wrap gap-3">
             <a href={t.cv.file} download className="btn bg-white text-ink hover:bg-cream">
               {t.cv.label}
